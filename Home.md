@@ -1,0 +1,1 @@
+Super Emu is a multi-system emulator written in D with emphasis on simplicity/easy of use (ROM management and configuration), connectivity/social (cloud profile, leaderboards, replays, multiplayer), and presentation (optimised for modern high-res displays)
